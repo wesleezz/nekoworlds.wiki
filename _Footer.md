@@ -1,1 +1,1 @@
-NekoWorlds
+NekoWorlds Wiki
